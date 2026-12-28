@@ -1,2 +1,37 @@
-# free-vrm-mmd-avatars
-10 free rigged original VRM &amp; MikuMikuDance (PMX) 3D characters with eye blinks, vowel lip-sync, leg IK, and hair/skirt physics (VSeeFace, Warudo, VNyan, VRChat, MMD, Unity, Godot, Blender). Free for commercial use with credit to Almighty.
+# Free Rigged VRM & MMD (PMX) 3D Avatars (10 Original Characters)
+
+**Live gallery:** [English](https://founden-bot.github.io/free-vrm-mmd-avatars/) · [日本語](https://founden-bot.github.io/free-vrm-mmd-avatars/ja/) · [繁體中文](https://founden-bot.github.io/free-vrm-mmd-avatars/zh-tw/) · [한국어](https://founden-bot.github.io/free-vrm-mmd-avatars/ko/)
+
+Ten original rigged 3D characters you can download free with no account, ready to drop straight into **VSeeFace, Warudo, VNyan, VMagicMirror, VirtualCast, cluster, VRChat, MikuMikuDance (MMD), Blender, Unity, Godot 4, Unreal Engine 5, and Three.js (`@pixiv/three-vrm`)**.
+
+Every character includes:
+- Full 65-bone humanoid skeleton with finger bones
+- Eye blink and vowel lip-sync blend shapes / MMD morphs (`まばたき`, `あいうえお`)
+- MMD standard Japanese bone names, leg IK, and swaying hair/clothes physics (`.pmx` ZIPs)
+- Free for personal and commercial use with credit to **Almighty** (no sexual or violent content)
+
+## Direct Downloads
+
+| Character | VRM (VTuber / Web / Unity) | MMD PMX (ZIP with textures & physics) | VRChat Unity Package | Game FBX |
+|---|---|---|---|---|
+| **New Year 2027 Sheep Girl** | [Download VRM (7.7 MB)](https://almighty.you/samples/avatars/sheepgirl.vrm) | [Download PMX ZIP (2.5 MB)](https://almighty.you/samples/avatars/sheepgirl-mmd.zip) | [Download VRChat ZIP (16 MB)](https://almighty.you/samples/avatars/sheepgirl-vrchat.zip) | - |
+| **New Year 2027 Sheep Boy** | [Download VRM (7.7 MB)](https://almighty.you/samples/avatars/sheepboy.vrm) | [Download PMX ZIP (2.5 MB)](https://almighty.you/samples/avatars/sheepboy-mmd.zip) | [Download VRChat ZIP (15 MB)](https://almighty.you/samples/avatars/sheepboy-vrchat.zip) | - |
+| **Stage Singer** | [Download VRM (7.9 MB)](https://almighty.you/samples/avatars/singer.vrm) | [Download PMX ZIP (2.7 MB)](https://almighty.you/samples/avatars/singer-mmd.zip) | [Download VRChat ZIP (17 MB)](https://almighty.you/samples/avatars/singer-vrchat.zip) | - |
+| **Silver-Haired Mage** | [Download VRM (11 MB)](https://almighty.you/samples/avatars/mage.vrm) | [Download PMX ZIP (2.6 MB)](https://almighty.you/samples/avatars/mage-mmd.zip) | [Download VRChat ZIP (19 MB)](https://almighty.you/samples/avatars/mage-vrchat.zip) | [Download FBX (9.3 MB)](https://almighty.you/samples/avatars/mage-game.fbx) |
+| **Fox-Eared Adventurer** | [Download VRM (11 MB)](https://almighty.you/samples/avatars/fox.vrm) | [Download PMX ZIP (2.5 MB)](https://almighty.you/samples/avatars/fox-mmd.zip) | [Download VRChat ZIP (19 MB)](https://almighty.you/samples/avatars/fox-vrchat.zip) | [Download FBX (8.9 MB)](https://almighty.you/samples/avatars/fox-game.fbx) |
+| **5-Member Idol Dance Group (5 characters in one ZIP)** | [Download VRM (14 MB)](https://almighty.you/samples/avatars/idols-vrm.zip) | [Download PMX ZIP (14 MB)](https://almighty.you/samples/avatars/idols-mmd.zip) | - | - |
+
+## Make Your Own Character From One Picture ($5, See It First)
+
+Want your own original character, OC, or illustration turned into a rigged VRM, MMD PMX, VRChat, or game character in about 3 minutes? Upload one drawing on Almighty, inspect the finished 3D character moving in your browser (or with your webcam), and pay $5 (¥800 / NT$160) only if you keep it. No account or subscription.
+
+- **English:** [Image to VRM Avatar](https://almighty.you/image-to-vrm?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack) · [Image to MMD Model (PMX)](https://almighty.you/image-to-mmd-model?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack) · [Image to Game Character](https://almighty.you/image-to-game-character?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack)
+- **日本語:** [画像からVRMアバターを作る](https://almighty.you/ja/image-to-vrm?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack) · [画像からMMDモデル (PMX) を作る](https://almighty.you/ja/image-to-mmd-model?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack) · [無料MMDモデル一覧](https://almighty.you/ja/free-mmd-models?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack)
+- **繁體中文:** [圖片轉 VRM 虛擬角色](https://almighty.you/zh-tw/image-to-vrm?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack) · [圖片轉 MMD 模型 (PMX)](https://almighty.you/zh-tw/image-to-mmd-model?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack)
+- **한국어:** [이미지로 VRM 아바타 만들기](https://almighty.you/ko/image-to-vrm?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack) · [이미지로 MMD 모델 만들기](https://almighty.you/ko/image-to-mmd-model?utm_source=github&utm_medium=free_avatars&utm_campaign=vrm_mmd_pack)
+
+## Free Browser Companion Tools (No Upload)
+
+- [VRM Viewer & License Inspector](https://almighty.you/vrm-viewer) · [VRM Editor](https://almighty.you/vrm-editor) · [VRM Optimizer](https://almighty.you/vrm-optimizer) · [VRM 1.0 to 0.x Converter](https://almighty.you/vrm-version-converter)
+- [VRM to PMX (VRoid to MMD)](https://almighty.you/vrm-to-pmx) · [PMX to VRM](https://almighty.you/pmx-to-vrm) · [PMX Viewer](https://almighty.you/pmx-viewer) · [Video to VMD Motion](https://almighty.you/video-to-vmd)
+- [34 Free VRM Animations (.vrma)](https://almighty.you/free-vrma) · [30 Free MMD Motions (.vmd)](https://almighty.you/mmd-motions) · [30 Free MMD Poses (.vpd)](https://almighty.you/mmd-poses)
