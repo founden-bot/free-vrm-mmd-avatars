@@ -35,3 +35,8 @@ Want your own original character, OC, or illustration turned into a rigged VRM, 
 - [VRM Viewer & License Inspector](https://almighty.you/vrm-viewer) · [VRM Editor](https://almighty.you/vrm-editor) · [VRM Optimizer](https://almighty.you/vrm-optimizer) · [VRM 1.0 to 0.x Converter](https://almighty.you/vrm-version-converter)
 - [VRM to PMX (VRoid to MMD)](https://almighty.you/vrm-to-pmx) · [PMX to VRM](https://almighty.you/pmx-to-vrm) · [PMX Viewer](https://almighty.you/pmx-viewer) · [Video to VMD Motion](https://almighty.you/video-to-vmd)
 - [34 Free VRM Animations (.vrma)](https://almighty.you/free-vrma) · [30 Free MMD Motions (.vmd)](https://almighty.you/mmd-motions) · [30 Free MMD Poses (.vpd)](https://almighty.you/mmd-poses)
+
+## VRChat VCC / ALCOM Checker & Local JPY/TWD Tools (日本語・繁體中文)
+
+- **Free Unity VRChat / VRM Avatar Checker (VCC & ALCOM VPM):** [日本語 (/ja/vcc)](https://almighty.you/ja/vcc) · [繁體中文 (/zh-tw/vcc)](https://almighty.you/zh-tw/vcc) · [GitHub Repo](https://github.com/founden-bot/almighty-vpm-vrm-tools)
+- **Unlimited 3D Converters & AI Credit Packs (One-time JPY / TWD, no subscription):** [日本語料金 (/ja/unlimited)](https://almighty.you/ja/unlimited) · [繁體中文方案 (/zh-tw/unlimited)](https://almighty.you/zh-tw/unlimited)
