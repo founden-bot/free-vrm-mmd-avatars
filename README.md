@@ -40,3 +40,9 @@ Want your own original character, OC, or illustration turned into a rigged VRM, 
 
 - **Free Unity VRChat / VRM Avatar Checker (VCC & ALCOM VPM):** [日本語 (/ja/vcc)](https://almighty.you/ja/vcc) · [繁體中文 (/zh-tw/vcc)](https://almighty.you/zh-tw/vcc) · [GitHub Repo](https://github.com/founden-bot/almighty-vpm-vrm-tools)
 - **Unlimited 3D Converters & AI Credit Packs (One-time JPY / TWD, no subscription):** [日本語料金 (/ja/unlimited)](https://almighty.you/ja/unlimited) · [繁體中文方案 (/zh-tw/unlimited)](https://almighty.you/zh-tw/unlimited)
+
+## itch.io Pack & Niconico Motion Demos (日本語 / 繁體中文)
+- **itch.io Free Starter Pack (ZIP):** https://almighty3d.itch.io/jp-tw-free-vrm-mmd-vrchat-starter-pack
+- **Niconico Video Dance Motion Demos (MMD):** https://www.nicovideo.jp/watch/sm47234652 · https://www.nicovideo.jp/watch/sm47234668
+- **VRChat VCC / ALCOM Free Checker (MIT, JA / ZH-TW UI):** https://almighty.you/ja/vcc · https://almighty.you/zh-tw/vcc
+- **3D Printing CC0 Calibration Pack (Cults3D):** https://cults3d.com/en/3d-model/tool/60mm-figurine-display-base-wall-step-calibration-gauge-cc0
