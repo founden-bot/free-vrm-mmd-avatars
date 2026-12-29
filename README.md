@@ -1,5 +1,9 @@
 # Free Rigged VRM & MMD (PMX) 3D Avatars (10 Original Characters)
 
+**Languages:** English | [日本語 (README.ja.md)](README.ja.md) | [繁體中文 (README.zh-TW.md)](README.zh-TW.md) | [한국어 (README.ko.md)](README.ko.md)
+
+**Free 0 JPY BOOTH shop:** [almighty3d.booth.pm](https://almighty3d.booth.pm/) (VRM/MMD pack, Moonrise stage, MIT VCC checker) · **VRoid Hub:** [Almighty Singer](https://hub.vroid.com/characters/6644248504032478156/models/5853159232431882444)
+
 **Live gallery:** [English](https://founden-bot.github.io/free-vrm-mmd-avatars/) · [日本語](https://founden-bot.github.io/free-vrm-mmd-avatars/ja/) · [繁體中文](https://founden-bot.github.io/free-vrm-mmd-avatars/zh-tw/) · [한국어](https://founden-bot.github.io/free-vrm-mmd-avatars/ko/)
 
 Ten original rigged 3D characters you can download free with no account, ready to drop straight into **VSeeFace, Warudo, VNyan, VMagicMirror, VirtualCast, cluster, VRChat, MikuMikuDance (MMD), Blender, Unity, Godot 4, Unreal Engine 5, and Three.js (`@pixiv/three-vrm`)**.
