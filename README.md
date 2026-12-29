@@ -58,7 +58,7 @@ Want your own original character, OC, or illustration turned into a rigged VRM, 
 
 ## App-Specific VRM 0.x & 1.0 Setup Guides (Tested 2027)
 
-Every CC0 avatar in this repository has been verified across major desktop VTuber, VR, and virtual-world apps:
+Every avatar in this repository has been verified across major desktop VTuber, VR, and virtual-world apps:
 
 | App | Supported VRM | Tested Starter Avatars & Setup |
 |---|---|---|
@@ -71,4 +71,4 @@ Every CC0 avatar in this repository has been verified across major desktop VTube
 | **VirtualCast** | VRM 0.x & 1.0 | [VirtualCast & SEED ONLINE Avatars](https://almighty.you/virtualcast-avatars) ([日本語](https://almighty.you/ja/virtualcast-avatars)) |
 | **VRChat (PC & Quest)** | Unity FBX/PhysBones | [Free VRChat PC & Quest Avatars](https://almighty.you/free-vrchat-avatars) & [VRM to VRChat Browser Converter](https://almighty.you/vrm-to-vrchat) |
 
-All 10 CC0 VRM avatars (zero signup): [https://almighty.you/free-vrm-models](https://almighty.you/free-vrm-models) · Custom VRM from one drawing ($5, see in 3D first): [https://almighty.you/image-to-vrm](https://almighty.you/image-to-vrm)
+All 10 free VRM avatars (no signup, credit Almighty): [https://almighty.you/free-vrm-models](https://almighty.you/free-vrm-models) · Custom VRM from one drawing ($5, see in 3D first): [https://almighty.you/image-to-vrm](https://almighty.you/image-to-vrm)

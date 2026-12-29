@@ -1,4 +1,4 @@
-# 무료 CC0 VRM · MMD (PMX) · VRChat 아바타 스타터 팩
+# 무료 VRM · MMD (PMX) · VRChat 아바타 스타터 팩
 
 상업적 이용이 가능한 무료 오리지널 3D 캐릭터(VRM, PMX, GLB)와 브라우저 3D 아바타 도구 모음입니다.
 
