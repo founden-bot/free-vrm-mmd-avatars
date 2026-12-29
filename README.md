@@ -46,3 +46,8 @@ Want your own original character, OC, or illustration turned into a rigged VRM, 
 - **Niconico Video Dance Motion Demos (MMD):** https://www.nicovideo.jp/watch/sm47234652 · https://www.nicovideo.jp/watch/sm47234668
 - **VRChat VCC / ALCOM Free Checker (MIT, JA / ZH-TW UI):** https://almighty.you/ja/vcc · https://almighty.you/zh-tw/vcc
 - **3D Printing CC0 Calibration Pack (Cults3D):** https://cults3d.com/en/3d-model/tool/60mm-figurine-display-base-wall-step-calibration-gauge-cc0
+
+## Official Marketplace Mirrors (Free Download)
+- **BOOTH.pm (Japan — Free 0 JPY VRM & MMD Pack):** https://almighty3d.booth.pm/items/9555812
+- **Sketchfab (3D Interactive Preview & Free Download):** https://sketchfab.com/almighty3d
+- **Qiita Technical Guide (Japanese VPM / VCC Checker):** https://qiita.com/almighty3d/items/fccc34faacad54aed4df
