@@ -55,3 +55,20 @@ Want your own original character, OC, or illustration turned into a rigged VRM, 
 - **BOOTH.pm (Japan - Free 0 JPY VRM & MMD Pack):** https://almighty3d.booth.pm/items/9555812
 - **Sketchfab (3D Interactive Preview & Free Download):** https://sketchfab.com/almighty3d
 - **Qiita Technical Guide (Japanese VPM / VCC Checker):** https://qiita.com/almighty3d/items/fccc34faacad54aed4df
+
+## App-Specific VRM 0.x & 1.0 Setup Guides (Tested 2027)
+
+Every CC0 avatar in this repository has been verified across major desktop VTuber, VR, and virtual-world apps:
+
+| App | Supported VRM | Tested Starter Avatars & Setup |
+|---|---|---|
+| **VSeeFace** | VRM 0.x only | [VSeeFace Avatars & NotVrm0Exception Fix](https://almighty.you/vseeface-avatars) ([日本語](https://almighty.you/ja/vseeface-avatars) / [한국어](https://almighty.you/ko/vseeface-avatars) / [繁體中文](https://almighty.you/zh-tw/vseeface-avatars)) |
+| **Warudo** | VRM 0.x & 1.0 | [Warudo Avatars & ARKit Setup](https://almighty.you/warudo-avatars) ([日本語](https://almighty.you/ja/warudo-avatars) / [한국어](https://almighty.you/ko/warudo-avatars) / [繁體中文](https://almighty.you/zh-tw/warudo-avatars)) |
+| **VNyan** | VRM 0.x & 1.0 | [VNyan Avatars & Blendshape Setup](https://almighty.you/vnyan-avatars) ([日本語](https://almighty.you/ja/vnyan-avatars) / [한국어](https://almighty.you/ko/vnyan-avatars)) |
+| **VMagicMirror** | VRM 0.x & 1.0 | [VMagicMirror No-Webcam Avatars](https://almighty.you/vmagicmirror-avatars) ([日本語](https://almighty.you/ja/vmagicmirror-avatars) / [한국어](https://almighty.you/ko/vmagicmirror-avatars)) |
+| **Animaze (Steam)** | VRM 0.x & 1.0 | [Animaze VRM Avatars](https://almighty.you/animaze-avatars) ([日本語](https://almighty.you/ja/animaze-avatars) / [한국어](https://almighty.you/ko/animaze-avatars)) |
+| **cluster** | VRM 0.x & 1.0 | [cluster Optimized Avatars](https://almighty.you/cluster-avatars) ([日本語](https://almighty.you/ja/cluster-avatars)) |
+| **VirtualCast** | VRM 0.x & 1.0 | [VirtualCast & SEED ONLINE Avatars](https://almighty.you/virtualcast-avatars) ([日本語](https://almighty.you/ja/virtualcast-avatars)) |
+| **VRChat (PC & Quest)** | Unity FBX/PhysBones | [Free VRChat PC & Quest Avatars](https://almighty.you/free-vrchat-avatars) & [VRM to VRChat Browser Converter](https://almighty.you/vrm-to-vrchat) |
+
+All 10 CC0 VRM avatars (zero signup): [https://almighty.you/free-vrm-models](https://almighty.you/free-vrm-models) · Custom VRM from one drawing ($5, see in 3D first): [https://almighty.you/image-to-vrm](https://almighty.you/image-to-vrm)
