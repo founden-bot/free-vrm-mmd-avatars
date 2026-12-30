@@ -74,3 +74,12 @@ Every avatar in this repository has been verified across major desktop VTuber, V
 | **VRChat (PC & Quest)** | Unity FBX/PhysBones | [Free VRChat PC & Quest Avatars](https://almighty.you/free-vrchat-avatars) & [VRM to VRChat Browser Converter](https://almighty.you/vrm-to-vrchat) |
 
 All 10 free VRM avatars (no signup, credit Almighty): [https://almighty.you/free-vrm-models](https://almighty.you/free-vrm-models) · Custom VRM from one drawing ($5, see in 3D first): [https://almighty.you/image-to-vrm](https://almighty.you/image-to-vrm)
+
+## Custom Characters, Multi-Character Sets & Studio Packs (See-It-First Pricing)
+
+Inspect your finished 3D character or model spinning in the browser before your card is charged (cards are held, never charged, until you click **Keep**):
+
+- **Single Rigged VRM / MMD / Game Character:** **$5** (1 free redo; 5 redos for $9) at [almighty.you/image-to-vrm](https://almighty.you/image-to-vrm?utm_source=github&utm_campaign=vtuber_dec30)
+- **Multi-Character Cast Sets:** **4 for $15** ($3.75 each) or **10 for $30** ($3.00 each), valid 12 months
+- **Characters Monthly Plan:** **$9/mo** for 2 rigged characters every month
+- **Commercial Studio Packs & First Model:** **$2** first Studio model / Photo-to-STL, **$15 Maker** (10 models, $1.50/model), **$50-$399** bundles, and **$29-$249/mo Studio Pro** at [almighty.you/pricing](https://almighty.you/pricing?utm_source=github&utm_campaign=vtuber_dec30)
