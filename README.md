@@ -2,6 +2,8 @@
 
 **Languages:** English | [日本語 (README.ja.md)](README.ja.md) | [繁體中文 (README.zh-TW.md)](README.zh-TW.md) | [한국어 (README.ko.md)](README.ko.md)
 
+**European & LatAm VRM pages:** [Deutsch](https://almighty.you/de/free-vrm-models) ([Image to VRM](https://almighty.you/de/image-to-vrm)) · [Français](https://almighty.you/fr/free-vrm-models) ([Image to VRM](https://almighty.you/fr/image-to-vrm)) · [Español](https://almighty.you/es/free-vrm-models) ([Image to VRM](https://almighty.you/es/image-to-vrm)) · [Português](https://almighty.you/pt/free-vrm-models) ([Image to VRM](https://almighty.you/pt/image-to-vrm))
+
 **Free 0 JPY BOOTH shop:** [almighty3d.booth.pm](https://almighty3d.booth.pm/) (VRM/MMD pack, Moonrise stage, MIT VCC checker) · **VRoid Hub:** [Almighty Singer](https://hub.vroid.com/characters/6644248504032478156/models/5853159232431882444)
 
 **Live gallery:** [English](https://founden-bot.github.io/free-vrm-mmd-avatars/) · [日本語](https://founden-bot.github.io/free-vrm-mmd-avatars/ja/) · [繁體中文](https://founden-bot.github.io/free-vrm-mmd-avatars/zh-tw/) · [한국어](https://founden-bot.github.io/free-vrm-mmd-avatars/ko/)
