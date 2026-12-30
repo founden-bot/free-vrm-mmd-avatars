@@ -83,3 +83,7 @@ Inspect your finished 3D character or model spinning in the browser before your 
 - **Multi-Character Cast Sets:** **4 for $15** ($3.75 each) or **10 for $30** ($3.00 each), valid 12 months
 - **Characters Monthly Plan:** **$9/mo** for 2 rigged characters every month
 - **Commercial Studio Packs & First Model:** **$2** first Studio model / Photo-to-STL, **$15 Maker** (10 models, $1.50/model), **$50-$399** bundles, and **$29-$249/mo Studio Pro** at [almighty.you/pricing](https://almighty.you/pricing?utm_source=github&utm_campaign=vtuber_dec30)
+
+### Programmatic Character & VRM REST API
+
+Need to automate rigged VRM 1.0/0.x, VRChat, MMD PMX, FBX, or GLB character creation in your app or pipeline? Use the unified Almighty Developer API ([API Reference](https://almighty.you/docs/api) | [API Keys & Live Playground](https://almighty.you/app/api) | [OpenAPI 3.1](https://almighty.you/openapi.json)) covering `POST /api/v1/characters`, `POST /api/v1/generate-3d`, `POST /api/v1/rig`, `POST /api/v1/texture`, and synchronous `POST /api/v1/convert`.
