@@ -31,3 +31,11 @@ VTuber（VSeeFace・Warudo・Animaze）、VRChat（PC / Quest）、MikuMikuDance
 ## ライセンスとAI表記
 
 収録サンプルは Almighty の AI 3D キャラクター生成パイプラインで制作・リグ調整したモデルであり、商用利用・改変ができます。クレジットに Almighty と書いてください。性的・暴力的な用途には使えません（詳細は [LICENSE](LICENSE)）。
+
+## カスタム3Dキャラ・複数体セット・Studioパック（見てから決済）
+
+画像1枚からVRM・MMD・ゲーム用3Dキャラや3Dモデルを作成し、ブラウザで回転・動作を確認して「保存」を押すまで課金されません：
+
+- **単体リグ付きキャラ（$5 / 約800円）**：[almighty.you/ja/image-to-vrm](https://almighty.you/ja/image-to-vrm?utm_source=github&utm_campaign=vtuber_dec30)
+- **複数体セット・月額プラン**：**4体セット $15**（1体あたり$3.75 / 12か月有効）、**10体セット $30**、**月額2体プラン $9/月（1,480円）**
+- **商用Studioパック**：**初回3Dモデル $2から**、**Maker 10モデルパック $15**、**Studio Pro $29/$99/$249/月**（商用利用可）：[almighty.you/pricing](https://almighty.you/pricing?utm_source=github&utm_campaign=vtuber_dec30)
